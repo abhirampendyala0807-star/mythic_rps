@@ -10,16 +10,12 @@ export interface RoundCommitment {
 export const DEFAULT_MOVES = ['Rock', 'Paper', 'Scissors']
 
 const MYTH_NAMES = [
-  // Greek
   'Zeus', 'Athena', 'Poseidon', 'Hades', 'Apollo', 'Artemis', 'Hermes', 'Ares',
   'Hera', 'Hephaestus', 'Demeter', 'Prometheus', 'Kronos', 'Nyx', 'Helios', 'Medusa', 'Nike',
-  // Egyptian
   'Osiris', 'Anubis', 'Ra', 'Isis', 'Horus', 'Thoth', 'Bastet', 'Seth',
   'Sekhmet', 'Sobek', 'Hathor', 'Ptah', 'Maat', 'Khepri', 'Apophis', 'Amun', 'Sphinx',
-  // Nordic
   'Odin', 'Thor', 'Loki', 'Freya', 'Tyr', 'Heimdall', 'Baldur', 'Fenrir',
   'Jormungandr', 'Valkyrie', 'Hel', 'Frigg', 'Skadi', 'Surtr', 'Ymir', 'Sleipnir', 'Yggdrasil',
-  // Roman
   'Jupiter', 'Mars', 'Minerva', 'Neptune', 'Pluto', 'Venus', 'Vulcan', 'Diana',
   'Mercury', 'Juno', 'Saturn', 'Janus', 'Bellona', 'Fortuna', 'Sol', 'Ceres', 'Vesta',
 ]
@@ -49,7 +45,6 @@ export function pickMythNames(count: number, existing: string[]): string[] {
   })
 }
 
-// Each move defeats the (N - 1) / 2 moves preceding it cyclically.
 export function judge(moves: string[], playerIdx: number, houseIdx: number): Outcome {
   if (playerIdx === houseIdx) return 'draw'
   const n = moves.length
