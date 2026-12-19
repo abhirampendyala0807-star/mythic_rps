@@ -17,59 +17,8 @@
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
 }
 
-@layer base {
-  body {
-    background-color: #141413;
-    color: #EAE8E1;
-    font-family: "DM Sans", system-ui, -apple-system, sans-serif;
-    min-height: 100vh;
-  }
-
-  ::selection {
-    background: #EAE8E1;
-    color: #141413;
-  }
-}
-
-@keyframes revealSnap {
-  0% {
-    opacity: 0;
-    transform: translateY(3px) scale(0.97);
-  }
-  100% {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-  }
-}
-
-.animate-reveal {
-  animation: revealSnap 180ms cubic-bezier(0.2, 0.8, 0.2, 1);
-}
-
-.hatch-cell {
+body {
   background-color: #141413;
-  background-image: repeating-linear-gradient(
-    -45deg,
-    transparent,
-    transparent 7px,
-    rgba(46, 45, 42, 0.45) 7px,
-    rgba(46, 45, 42, 0.45) 8px
-  );
-}
-
-::-webkit-scrollbar {
-  width: 6px;
-  height: 6px;
-}
-
-::-webkit-scrollbar-track {
-  background: #141413;
-}
-
-::-webkit-scrollbar-thumb {
-  background: #2E2D2A;
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: #52504A;
+  color: #EAE8E1;
+  font-family: "DM Sans", system-ui, -apple-system, sans-serif;
 }
